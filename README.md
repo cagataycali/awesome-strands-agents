@@ -253,6 +253,7 @@ Prefix your package name with `strands-`:
 | [CRE Investment Analysis Agent](https://github.com/michitson/cre-chatbot-strands-ts) | Commercial Real Estate investment-analysis agent on the Strands Agents TypeScript SDK + AWS Bedrock (Claude Sonnet 4.6) + Amplify Gen2 with Newton-Raphson IRR and tornado-style sensitivity | [michitson/cre-chatbot-strands-ts](https://github.com/michitson/cre-chatbot-strands-ts) | Enterprise Apps |
 | [Overwatch](https://github.com/michaellandi/overwatch) | Orchestrate parallel AI agents from a single pane of glass — TypeScript control tower for multi-agent Strands workflows | [michaellandi/overwatch](https://github.com/michaellandi/overwatch) | Developer Tools |
 | [Kaela Strands Agent Part 1](https://github.com/Kaela-Calvert/strands-agent-part-1) | Introductory hands-on TypeScript Strands Agents tutorial project — first-agent walkthrough with typed tools and Bedrock integration | [Kaela-Calvert/strands-agent-part-1](https://github.com/Kaela-Calvert/strands-agent-part-1) | Examples |
+| [ClickHouse Loom](https://github.com/ClickHouse/loom) | Self-hosted memory server on ClickHouse; `LoomMemoryStore` implements the Strands Memory Manager's `MemoryStore` protocol in Python and TypeScript, so agents recall memories on fresh user turns |
 
 ## Blog Posts & Articles
 
