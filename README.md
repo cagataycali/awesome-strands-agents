@@ -254,6 +254,7 @@ Prefix your package name with `strands-`:
 | [Overwatch](https://github.com/michaellandi/overwatch) | Orchestrate parallel AI agents from a single pane of glass — TypeScript control tower for multi-agent Strands workflows | [michaellandi/overwatch](https://github.com/michaellandi/overwatch) | Developer Tools |
 | [Kaela Strands Agent Part 1](https://github.com/Kaela-Calvert/strands-agent-part-1) | Introductory hands-on TypeScript Strands Agents tutorial project — first-agent walkthrough with typed tools and Bedrock integration | [Kaela-Calvert/strands-agent-part-1](https://github.com/Kaela-Calvert/strands-agent-part-1) | Examples |
 | [ClickHouse Loom](https://github.com/ClickHouse/loom) | Self-hosted memory server on ClickHouse; `LoomMemoryStore` implements the Strands Memory Manager's `MemoryStore` protocol in Python and TypeScript, so agents recall memories on fresh user turns |
+| [Strands Grades](https://github.com/smart-sites/strands-grades) | Grades.com review tools for Strands Agents: search Google and other customer reviews, summarize ratings, draft replies and send review requests | [smart-sites/strands-grades](https://github.com/smart-sites/strands-grades) | Tools & Integration |
 
 ## Blog Posts & Articles
 
